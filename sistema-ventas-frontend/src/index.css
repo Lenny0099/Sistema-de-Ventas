@@ -1,0 +1,28 @@
+/* src/index.css */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+  --primary: #4f46e5;    /* Índigo moderno */
+  --success: #10b981;    /* Esmeralda para precios/ganancias */
+  --warning: #f59e0b;    /* Ámbar para stock bajo */
+  --danger: #ef4444;     /* Rojo para alertas/eliminar */
+  --bg-main: #f8fafc;    /* Gris casi blanco profesional */
+  --bg-card: #ffffff;
+  --text-main: #1e293b;  /* Slate oscuro para texto principal */
+  --text-muted: #64748b; /* Slate medio para subtítulos */
+  --border: #e2e8f0;     /* Gris suave para bordes y tablas */
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif; /* Tipografía limpia y moderna */
+  background-color: var(--bg-main);
+  color: var(--text-main);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Scrollbar personalizada minimalista */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 10px; }
+::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
